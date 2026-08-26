@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+dataset/
+datasets/
+train/
+val/
+test/
+images/
+labels/
+
+# YOLO training outputs
+runs/
+outputs/
+weights/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Kaggle
+kaggle/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
